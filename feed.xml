@@ -3,13 +3,6 @@
   <Ad>
     <Id>kpi-cdc3bde0</Id>
     <ListingFee>Package</ListingFee>
-    <Promo>Manual</Promo>
-    <PromoManualOptions>
-      <Item>
-        <Bid>40</Bid>
-        <DailyLimit>50</DailyLimit>
-      </Item>
-    </PromoManualOptions>
     <Title>Каркасный дом 72 м² для ПМЖ, проект К-01-225</Title>
     <Price>2145600</Price>
     <Address>Владимир</Address>
@@ -69,13 +62,6 @@
   <Ad>
     <Id>kpi-b5bb40a7</Id>
     <ListingFee>Package</ListingFee>
-    <Promo>Manual</Promo>
-    <PromoManualOptions>
-      <Item>
-        <Bid>40</Bid>
-        <DailyLimit>50</DailyLimit>
-      </Item>
-    </PromoManualOptions>
     <Title>Каркасный дом 85 м² для ПМЖ, проект К-01-232</Title>
     <Price>2533000</Price>
     <Address>Владимир</Address>
@@ -135,13 +121,6 @@
   <Ad>
     <Id>kpi-2cd8c9f4</Id>
     <ListingFee>Package</ListingFee>
-    <Promo>Manual</Promo>
-    <PromoManualOptions>
-      <Item>
-        <Bid>40</Bid>
-        <DailyLimit>50</DailyLimit>
-      </Item>
-    </PromoManualOptions>
     <Title>Барнхаус 98 м² для ПМЖ, проект Б-08С-021</Title>
     <Price>3557400</Price>
     <Address>Владимир</Address>
@@ -258,13 +237,6 @@
   <Ad>
     <Id>kpi-310a0f8f</Id>
     <ListingFee>Package</ListingFee>
-    <Promo>Manual</Promo>
-    <PromoManualOptions>
-      <Item>
-        <Bid>40</Bid>
-        <DailyLimit>50</DailyLimit>
-      </Item>
-    </PromoManualOptions>
     <Title>Дом из клеёного бруса 96 м², проект КБ-05-156</Title>
     <Price>3686400</Price>
     <Address>Владимир</Address>
